@@ -1,1 +1,0 @@
-![sydän](https://pixabay.com/fi/vectors/syd%c3%a4n-kuvaketta-syd%c3%a4men-terveys-2316451/)
